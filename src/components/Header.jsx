@@ -15,7 +15,7 @@ function Header() {
           <Link to="/reviews">Отзывы</Link>
           <Link to="/contacts">Контакты</Link>
           <Link to="/news">Новости</Link>
-          <Link to="/about">Обо мне</Link>
+          <Link to="/about">OBo мне</Link>
           <Link to="/blog">Блог</Link>
         </nav>
 

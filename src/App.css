@@ -419,3 +419,192 @@
   color: #d5dde1;
   margin-bottom: 16px;
 }
+
+@media (max-width: 1200px) {
+  .container {
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .sessions-grid,
+  .about-row,
+  .price-row,
+  .map-row,
+  .news-grid,
+  .detail-row,
+  .blog-list {
+    width: 100%;
+  }
+
+  .reviews-row {
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  .review {
+    width: 33%;
+  }
+
+  .review-main {
+    height: auto;
+    min-height: 270px;
+  }
+
+  .map-img {
+    width: 60%;
+  }
+
+  .pool-column {
+    width: 40%;
+  }
+
+  .detail-text {
+    width: 50%;
+  }
+
+  .detail-row img {
+    width: 50%;
+  }
+
+  .blog-card img {
+    width: 40%;
+  }
+}
+
+@media (max-width: 700px) {
+  .header-inner {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 20px;
+  }
+
+  .title {
+    font-size: 22px;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .hero {
+    height: 300px;
+    padding: 0 16px;
+    margin-bottom: 50px;
+  }
+
+  .hero-small {
+    font-size: 14px;
+    gap: 12px;
+  }
+
+  .hero-big {
+    font-size: 30px;
+  }
+
+  .block {
+    margin-bottom: 50px;
+  }
+
+  .sessions-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+
+  .session {
+    height: 150px;
+  }
+
+  .session-big {
+    grid-row: auto;
+    height: 220px;
+  }
+
+  .reviews-row {
+    flex-direction: column;
+  }
+
+  .review {
+    width: 100%;
+  }
+
+  .review-faded {
+    display: none;
+  }
+
+  .about-row {
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 40px;
+  }
+
+  .about-row:last-child {
+    flex-direction: column-reverse;
+  }
+
+  .about-row img {
+    width: 100%;
+  }
+
+  .about-text {
+    width: 100%;
+  }
+
+  .price-row {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .price-list {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .certificate {
+    width: 100%;
+  }
+
+  .certificate img {
+    width: 100%;
+  }
+
+  .map-row {
+    flex-direction: column;
+  }
+
+  .map-img {
+    width: 100%;
+    height: 240px;
+  }
+
+  .pool-column {
+    width: 100%;
+  }
+
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .detail-text {
+    width: 100%;
+  }
+
+  .detail-row img {
+    width: 100%;
+  }
+
+  .blog-card {
+    flex-direction: column;
+  }
+
+  .blog-card img {
+    width: 100%;
+  }
+}
