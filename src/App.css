@@ -1,0 +1,421 @@
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.page {
+  padding-top: 30px;
+  margin-bottom: 40px;
+}
+
+.block {
+  margin-bottom: 80px;
+}
+
+.btn {
+  background: #0088c2;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 3px;
+  font-size: 12px;
+  display: inline-block;
+}
+
+.btn-white {
+  background: white;
+  color: #0088c2;
+  padding: 8px 14px;
+  border-radius: 3px;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.tag {
+  background: #0088c2;
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.header {
+  padding: 20px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  gap: 35px;
+}
+
+.menu a {
+  font-size: 12px;
+}
+
+.footer {
+  margin-top: 80px;
+  padding: 24px 0;
+  text-align: center;
+  font-size: 12px;
+  color: #aab6bc;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-family: "Philosopher", serif;
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+.leaf-right {
+  transform: scaleX(-1);
+}
+
+.hero {
+  height: 460px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.hero-small {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-family: "Philosopher", serif;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.hero-small img {
+  filter: brightness(0) invert(1);
+}
+
+.hero-big {
+  font-family: "Philosopher", serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.sessions-grid {
+  width: 800px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 160px 160px;
+  gap: 12px;
+}
+
+.session {
+  background-color: #00475f;
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+  padding: 20px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.session p {
+  font-family: "Philosopher", serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.session-big {
+  grid-row: 1 / 3;
+  border-bottom: 5px solid #0088c2;
+}
+
+.reviews-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.review {
+  width: 420px;
+  border-radius: 4px;
+  padding: 30px;
+}
+
+.review h4 {
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.review p {
+  font-size: 11px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.review-main {
+  background: #0088c2;
+  height: 270px;
+}
+
+.review-faded {
+  background: #0a4c64;
+  height: 190px;
+  overflow: hidden;
+  color: #3e7690;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: #6c7a82;
+}
+
+.dot-active {
+  background: white;
+}
+
+.about-row {
+  width: 800px;
+  margin: 0 auto 60px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-row img {
+  width: 360px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.about-text {
+  width: 360px;
+}
+
+.about-text h3 {
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.about-text p {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #d5dde1;
+  margin-bottom: 12px;
+}
+
+.price-row {
+  width: 800px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.price-list {
+  width: 330px;
+  margin-top: 50px;
+}
+
+.price-list li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 22px;
+  font-size: 12px;
+}
+
+.price-list span {
+  margin-left: 14px;
+  flex: 1;
+}
+
+.certificate {
+  width: 350px;
+  text-align: center;
+}
+
+.certificate img {
+  width: 350px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.certificate p {
+  font-family: "Philosopher", serif;
+  font-size: 14px;
+}
+
+.map-row {
+  width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.map-img {
+  width: 650px;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.pool-column {
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pool {
+  background: #0088c2;
+  border-radius: 6px;
+  padding: 22px;
+}
+
+.pool h3 {
+  font-family: "Philosopher", serif;
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+.pool p {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+
+.news-grid {
+  width: 800px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.news-card {
+  height: 190px;
+  background-color: #00475f;
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.news-card p {
+  font-family: "Philosopher", serif;
+  font-size: 14px;
+}
+
+.detail-row {
+  width: 800px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.detail-text {
+  width: 370px;
+}
+
+.detail-text .tag {
+  margin-bottom: 18px;
+}
+
+.detail-text h3 {
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.detail-text p {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #d5dde1;
+  margin-bottom: 12px;
+}
+
+.detail-row img {
+  width: 390px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.blog-list {
+  width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.blog-card {
+  display: flex;
+  gap: 24px;
+  padding: 20px;
+  border: 1px solid #0a5a78;
+  border-radius: 6px;
+}
+
+.blog-card img {
+  width: 300px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.blog-text {
+  flex: 1;
+}
+
+.blog-text .tag {
+  margin-bottom: 14px;
+}
+
+.blog-text h3 {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.blog-text p {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #d5dde1;
+  margin-bottom: 16px;
+}

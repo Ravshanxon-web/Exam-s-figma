@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #162832;
+  color: white;
+  font-family: "Mulish", sans-serif;
+  font-size: 14px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+}
+
+button {
+  font-family: "Mulish", sans-serif;
+  cursor: pointer;
+  border: none;
+}
